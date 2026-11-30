@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Instructional Design Blueprint | Student Activity Sector</title>
+<style>
+:root{--navy:#17324d;--teal:#078f83;--mint:#e9f5f2;--blue:#edf3fa;--purple:#f2eef8;--gold:#fff4e3;--ink:#243447;--muted:#657487;--line:#dce4eb;--paper:#fff;--bg:#f4f7fa}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Arial,Helvetica,sans-serif}
+header{background:linear-gradient(120deg,#17324d,#176b70);color:#fff;padding:42px 22px}
+.wrap{max-width:1100px;margin:auto;padding:0 20px}
+.kicker{text-transform:uppercase;letter-spacing:2px;font-size:12px;font-weight:700;opacity:.8}
+h1{font-size:clamp(28px,4vw,42px);line-height:1.12;margin:10px 0}
+header p{max-width:760px;color:#e4f0f2;margin:12px 0 0}
+main{padding:26px 0 60px}
+.intro,.step,.final{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:24px;margin:0 0 18px;box-shadow:0 4px 16px rgba(25,50,75,.04)}
+.intro h2,.step h2,.final h2{margin:0 0 8px;color:var(--navy)}
+.step-head{display:flex;gap:14px;align-items:flex-start;margin-bottom:18px}
+.num{width:38px;height:38px;flex:0 0 38px;border-radius:11px;background:var(--mint);color:var(--teal);display:grid;place-items:center;font-weight:800}
+.sub{color:var(--muted);margin:0}
+h3{font-size:17px;color:var(--navy);margin:20px 0 8px}
+p{margin:7px 0}
+.questions{background:#f7f9fb;border-left:4px solid var(--teal);padding:13px 17px;border-radius:8px;margin:12px 0}
+.questions strong{display:block;margin-bottom:5px}
+ul{margin:8px 0;padding-left:22px}
+li{margin:5px 0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+label{display:block;font-weight:700;font-size:13px;color:#40536a;margin:10px 0 5px}
+input,textarea,select{width:100%;border:1px solid #cbd6df;border-radius:8px;padding:11px 12px;font:inherit;color:var(--ink);background:#fff}
+textarea{min-height:82px;resize:vertical}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px}
+th,td{border:1px solid var(--line);padding:10px;text-align:left;vertical-align:top}
+th{background:#edf3f7;color:var(--navy)}
+.note{font-size:13px;color:var(--muted)}
+.tag{display:inline-block;padding:4px 9px;border-radius:30px;background:var(--blue);color:var(--navy);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.5px}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+button{border:0;border-radius:9px;padding:11px 16px;background:var(--teal);color:white;font-weight:700;cursor:pointer}
+button.secondary{background:#e8eef3;color:var(--navy)}
+button:hover{filter:brightness(.96)}
+.callout{background:var(--gold);border:1px solid #f0dfc1;padding:13px 16px;border-radius:9px;margin:12px 0}
+.footer{text-align:center;color:var(--muted);font-size:12px;margin-top:24px}
+@media(max-width:700px){.grid{grid-template-columns:1fr}.intro,.step,.final{padding:18px}header{padding:32px 0}table{display:block;overflow-x:auto}}
+@media print{body{background:#fff}.step,.intro,.final{box-shadow:none;break-inside:avoid}header{background:#17324d!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.actions{display:none}input,textarea{border:0;border-bottom:1px solid #aaa;border-radius:0}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <div class="kicker">Practical Instructional Design | Student Activity Sector</div>
+  <h1>From Performance Need to Training Plan</h1>
+  <p>An end-to-end design map and working template. Use the guiding questions to diagnose a need, understand learners, define outcomes, select learning approaches, and build a realistic session plan.</p>
+ </div>
+</header>
+<main class="wrap">
+<section class="intro">
+ <span class="tag">How to use this blueprint</span>
+ <h2>One continuous design challenge</h2>
+ <p>Work through the sections in sequence. Keep the same problem or development opportunity throughout so that every design decision connects to the original need.</p>
+ <div class="callout"><strong>Design principle:</strong> Start with the performance need, not with a topic or a presentation. Training is appropriate when a knowledge or skill gap contributes to the performance gap.</div>
+</section>
+
+<section class="step">
+ <div class="step-head"><div class="num">01</div><div><h2>Identify the Problem or Development Need</h2><p class="sub">WHY is training needed?</p></div></div>
+ <p>Clarify the situation that needs to improve. Distinguish a performance problem from a general interest in developing people.</p>
+ <div class="questions"><strong>Guiding questions</strong>
+  <ul><li>What is happening now?</li><li>What should be happening instead?</li><li>Who is affected by this gap?</li><li>What evidence suggests that a gap exists?</li><li>What may be causing the gap: knowledge, skills, motivation, process, tools, or resources?</li><li>Can training realistically address the cause, or is another intervention needed?</li></ul>
+ </div>
+ <div class="grid">
+  <div><label for="need">Problem / development opportunity</label><textarea id="need" placeholder="Describe the situation..."></textarea></div>
+  <div><label for="gap">Current performance vs. desired performance</label><textarea id="gap" placeholder="What happens now, and what should happen?"></textarea></div>
+  <div><label for="evidence">Evidence / examples</label><textarea id="evidence" placeholder="Observations, feedback, results, incidents..."></textarea></div>
+  <div><label for="cause">Likely cause and training relevance</label><textarea id="cause" placeholder="What is causing the gap? Why is training appropriate?"></textarea></div>
+ </div>
+</section>
+
+<section class="step">
+ <div class="step-head"><div class="num">02</div><div><h2>Analyze the Target Audience</h2><p class="sub">WHO are the learners?</p></div></div>
+ <p>Understand the learners' context before deciding what content and learning experience to design.</p>
+ <div class="questions"><strong>Guiding questions</strong>
+  <ul><li>Who will attend? What are their roles and responsibilities?</li><li>How many learners are expected?</li><li>What is their level of experience in student activities?</li><li>What do they already know or know how to do?</li><li>What do they find challenging?</li><li>What do they expect or need from the training?</li><li>What language, accessibility, technology, or scheduling considerations should be addressed?</li><li>Are learners at similar or different levels? How will the design accommodate those differences?</li></ul>
+ </div>
+ <div class="grid">
+  <div><label for="audience">Audience / roles</label><textarea id="audience" placeholder="e.g. student activity coordinators, club leaders..."></textarea></div>
+  <div><label for="experience">Experience and existing knowledge</label><textarea id="experience" placeholder="What experience and prior knowledge do they bring?"></textarea></div>
+  <div><label for="needs">Learning needs and challenges</label><textarea id="needs" placeholder="What do they need to improve?"></textarea></div>
+  <div><label for="context">Learner context and constraints</label><textarea id="context" placeholder="Group size, language, access, schedule, technology..."></textarea></div>
+ </div>
+ <h3>Build a simple learner persona</h3>
+ <div class="grid">
+  <div><label for="persona">Persona name / role</label><input id="persona" placeholder="e.g. New Student Activities Coordinator"></div>
+  <div><label for="goal">What does this learner want to achieve?</label><input id="goal" placeholder="Describe the learner's goal"></div>
+  <div><label for="frustration">Main challenge</label><input id="frustration" placeholder="Describe the learner's challenge"></div>
+  <div><label for="support">Support needed to learn</label><input id="support" placeholder="Practice, examples, feedback, job aids..."></div>
+ </div>
+</section>
+
+<section class="step">
+ <div class="step-head"><div class="num">03</div><div><h2>Apply Adult Learning Principles</h2><p class="sub">HOW can the learning experience respect adult learners?</p></div></div>
+ <p>Use adult learning principles to make the training relevant, practical, participatory, and connected to learners' experience.</p>
+ <table>
+  <thead><tr><th>Principle</th><th>Design implication</th><th>Example in student activities</th></tr></thead>
+  <tbody>
+   <tr><td>Need to know</td><td>Explain why the learning matters.</td><td>Connect event planning skills to successful student events.</td></tr>
+   <tr><td>Self-direction</td><td>Give learners appropriate choice and ownership.</td><td>Let groups choose an event concept to develop.</td></tr>
+   <tr><td>Experience</td><td>Build on prior experience and peer learning.</td><td>Invite learners to share lessons from events they organized.</td></tr>
+   <tr><td>Readiness to learn</td><td>Address current roles and real responsibilities.</td><td>Use challenges coordinators are facing this semester.</td></tr>
+   <tr><td>Problem-centered orientation</td><td>Use realistic problems and practical application.</td><td>Ask teams to respond to a last-minute event disruption.</td></tr>
+   <tr><td>Motivation</td><td>Support confidence, progress, and meaningful achievement.</td><td>Give feedback and let teams present an improved event plan.</td></tr>
+  </tbody>
+ </table>
+ <div class="questions"><strong>Guiding questions</strong>
+  <ul><li>How will learners understand the relevance of this training?</li><li>Where can their previous experience contribute?</li><li>What choices or ownership can learners have?</li><li>Which real challenges can they work on?</li><li>How will they receive feedback and recognize progress?</li><li>How will they apply what they learn after the session?</li></ul>
+ </div>
+ <label for="adultdesign">How will you apply adult learning principles in this training?</label>
+ <textarea id="adultdesign" placeholder="List the design choices you will make and where they will appear in the session..."></textarea>
+ <div class="callout"><strong>Quick redesign challenge:</strong> Replace a 60-minute lecture about event management with a learner-centered experience. What will learners discuss, decide, practice, or create?</div>
+</section>
+
+<section class="step">
+ <div class="step-head"><div class="num">04</div><div><h2>Define the Desired Performance</h2><p class="sub">WHAT should learners do differently?</p></div></div>
+ <p>Translate the identified need into observable workplace or student-activity performance.</p>
+ <div class="questions"><strong>Guiding questions</strong>
+  <ul><li>What should learners be able to do after training?</li><li>In what situation or context should they perform?</li><li>What does successful performance look like?</li><li>What observable behavior would demonstrate improvement?</li></ul>
+ </div>
+ <label for="performance">Desired performance statement</label>
+ <textarea id="performance" placeholder="After the training, participants should be able to..."></textarea>
+</section>
+
+<section class="step">
+ <div class="step-head"><div class="num">05</div><div><h2>Write SMART Learning Objectives</h2><p class="sub">WHAT measurable outcomes should the training achieve?</p></div></div>
+ <p>Write objectives that describe what participants will demonstrate, not what the trainer will cover.</p>
+ <div class="callout"><strong>SMART means:</strong> Specific · Measurable · Achievable · Relevant · Time-bound</div>
+ <div class="questions"><strong>Guiding questions</strong>
+  <ul><li>What exactly should participants be able to do?</li><li>How will achievement be observed or measured?</li><li>Is the objective realistic for the audience and available training time?</li><li>Does it address the identified performance need?</li><li>By when should the participant demonstrate the outcome?</li></ul>
+ </div>
+ <p><strong>Objective writing prompt:</strong> By the end of the training, participants will be able to + observable action + content / context + measurable standard where appropriate.</p>
+ <div class="grid">
+  <div><label for="obj1">Learning objective 1</label><textarea id="obj1" placeholder="By the end of the training, participants will be able to..."></textarea></div>
+  <div><label for="obj2">Learning objective 2</label><textarea id="obj2" placeholder="By the end of the training, participants will be able to..."></textarea></div>
+  <div><label for="obj3">Learning objective 3</label><textarea id="obj3" placeholder="By the end of the training, participants will be able to..."></textarea></div>
+  <div><label for="measure">How will achievement be measured?</label><textarea id="measure" placeholder="Checklist, demonstration, completed plan, presentation, observed practice..."></textarea></div>
+ </div>
+ <h3>SMART quality check</h3>
+ <div class="questions">
+  <ul><li>Specific: Is the expected action clear?</li><li>Measurable: Can achievement be assessed?</li><li>Achievable: Can this audience achieve it in the available time?</li><li>Relevant: Does it address the performance need?</li><li>Time-bound: Is the expected timeframe clear?</li></ul>
+ </div>
+</section>
+
+<section class="step">
+ <div class="step-head"><div class="num">06</div><div><h2>Develop the Learning Outline</h2><p class="sub">WHAT content needs to be covered to achieve the objectives?</p></div></div>
+ <p>Break each objective into the essential topics, concepts, steps, or knowledge learners need. Keep the outline focused on what supports performance.</p>
+ <div class="questions"><strong>Guiding questions</strong>
+  <ul><li>What must learners know before they can perform the task?</li><li>What concepts, processes, or steps are essential?</li><li>What content is foundational, and what builds on it?</li><li>What can be removed because it does not support an objective?</li><li>What should be covered in the session versus provided as pre-reading or a job aid?</li></ul>
+ </div>
+ <table>
+  <thead><tr><th>Linked objective</th><th>Main topic</th><th>Subtopics / key points</th><th>Priority</th></tr></thead>
+  <tbody>
+   <tr><td><textarea placeholder="Objective 1"></textarea></td><td><textarea placeholder="Main topic"></textarea></td><td><textarea placeholder="Essential points"></textarea></td><td><select><option>Essential</option><option>Useful</option><option>Optional</option></select></td></tr>
+   <tr><td><textarea placeholder="Objective 2"></textarea></td><td><textarea placeholder="Main topic"></textarea></td><td><textarea placeholder="Essential points"></textarea></td><td><select><option>Essential</option><option>Useful</option><option>Optional</option></select></td></tr>
+   <tr><td><textarea placeholder="Objective 3"></textarea></td><td><textarea placeholder="Main topic"></textarea></td><td><textarea placeholder="Essential points"></textarea></td><td><select><option>Essential</option><option>Useful</option><option>Optional</option></select></td></tr>
+  </tbody>
+ </table>
+</section>
+
+<section class="step">
+ <div class="step-head"><div class="num">07</div><div><h2>Select Learning Methodologies</h2><p class="sub">HOW will learners engage with the content?</p></div></div>
+ <p>Select a methodology based on the objective, learner profile, content, and level of practice required.</p>
+ <table>
+  <thead><tr><th>Learning requirement</th><th>Possible methodologies</th></tr></thead>
+  <tbody>
+   <tr><td>Acquire essential knowledge</td><td>Short presentation, guided explanation, reading</td></tr>
+   <tr><td>Understand a concept or process</td><td>Demonstration, guided discussion, case study</td></tr>
+   <tr><td>Apply a skill or process</td><td>Practice, simulation, demonstration and practice</td></tr>
+   <tr><td>Analyze a situation</td><td>Case analysis, problem-based learning</td></tr>
+   <tr><td>Make decisions</td><td>Scenario-based learning, decision exercise</td></tr>
+   <tr><td>Develop interpersonal skills</td><td>Role-play, peer practice, feedback</td></tr>
+   <tr><td>Create a solution or product</td><td>Project-based learning, design challenge</td></tr>
+  </tbody>
+ </table>
+ <div class="questions"><strong>Guiding questions</strong>
+  <ul><li>What must learners do to achieve each objective?</li><li>Do they need to listen, discuss, analyze, practice, decide, or create?</li><li>Which methodology best supports that performance?</li><li>Does it suit the audience, group size, and available time?</li><li>What evidence will show that the method worked?</li></ul>
+ </div>
+ <div class="grid">
+  <div><label for="method1">Objective 1 — selected methodology</label><textarea id="method1" placeholder="Method and why it fits..."></textarea></div>
+  <div><label for="method2">Objective 2 — selected methodology</label><textarea id="method2" placeholder="Method and why it fits..."></textarea></div>
+  <div><label for="method3">Objective 3 — selected methodology</label><textarea id="method3" placeholder="Method and why it fits..."></textarea></div>
+ </div>
+</section>
+
+<section class="step">
+ <div class="step-head"><div class="num">08</div><div><h2>Design Learning Activities</h2><p class="sub">WHAT will participants actually do?</p></div></div>
+ <p>Turn each methodology into a clear task that gives learners an opportunity to practice or demonstrate the objective.</p>
+ <div class="questions"><strong>Guiding questions</strong>
+  <ul><li>What will participants do during the activity?</li><li>What are the instructions and expected output?</li><li>Is the activity directly aligned with a learning objective?</li><li>Does it provide enough practice and feedback?</li><li>How will the facilitator debrief and connect the activity to real work?</li><li>Can it be completed with the available group size, time, and resources?</li></ul>
+ </div>
+ <table>
+  <thead><tr><th>Objective</th><th>Activity name and instructions</th><th>Participant output</th><th>Debrief / feedback</th></tr></thead>
+  <tbody>
+   <tr><td><textarea placeholder="Linked objective"></textarea></td><td><textarea placeholder="What will participants do?"></textarea></td><td><textarea placeholder="What will they produce or demonstrate?"></textarea></td><td><textarea placeholder="How will learning be reinforced?"></textarea></td></tr>
+   <tr><td><textarea placeholder="Linked objective"></textarea></td><td><textarea placeholder="What will participants do?"></textarea></td><td><textarea placeholder="What will they produce or demonstrate?"></textarea></td><td><textarea placeholder="How will learning be reinforced?"></textarea></td></tr>
+  </tbody>
+ </table>
+</section>
+
+<section class="step">
+ <div class="step-head"><div class="num">09</div><div><h2>Develop the Training Session Plan</h2><p class="sub">WHEN will each component happen, and in what sequence?</p></div></div>
+ <p>Organize the content and activities into a logical learning journey. Include opening, input, practice, feedback, application, and closure as appropriate.</p>
+ <div class="questions"><strong>Guiding questions</strong>
+  <ul><li>What should happen first to prepare learners?</li><li>What knowledge or demonstration is needed before practice?</li><li>What is the most logical sequence of topics and activities?</li><li>How will each component connect to the objectives?</li><li>Where should breaks, transitions, reflection, and evaluation happen?</li><li>Does the total duration fit the available session time?</li></ul>
+ </div>
+ <table>
+  <thead><tr><th>Sequence / time</th><th>Topic / content</th><th>Linked objective</th><th>Method / activity</th><th>Duration</th></tr></thead>
+  <tbody>
+   <tr><td><input placeholder="1"></td><td><textarea placeholder="Opening / topic"></textarea></td><td><textarea placeholder="Objective"></textarea></td><td><textarea placeholder="Method / activity"></textarea></td><td><input placeholder="15 min"></td></tr>
+   <tr><td><input placeholder="2"></td><td><textarea placeholder="Topic"></textarea></td><td><textarea placeholder="Objective"></textarea></td><td><textarea placeholder="Method / activity"></textarea></td><td><input placeholder="30 min"></td></tr>
+   <tr><td><input placeholder="3"></td><td><textarea placeholder="Topic"></textarea></td><td><textarea placeholder="Objective"></textarea></td><td><textarea placeholder="Method / activity"></textarea></td><td><input placeholder="30 min"></td></tr>
+   <tr><td><input placeholder="4"></td><td><textarea placeholder="Topic / closure"></textarea></td><td><textarea placeholder="Objective"></textarea></td><td><textarea placeholder="Method / activity"></textarea></td><td><input placeholder="15 min"></td></tr>
+  </tbody>
+ </table>
+ <p class="note">Add or remove rows as needed in your own working copy. Make sure the session duration includes breaks and transitions if they are part of the scheduled time.</p>
+</section>
+
+<section class="step">
+ <div class="step-head"><div class="num">10</div><div><h2>Plan Timing and Resources</h2><p class="sub">WHAT is needed to deliver the session successfully?</p></div></div>
+ <h3>A. Time allocation</h3>
+ <p>Estimate time based on the learning task, not just the amount of content.</p>
+ <div class="questions"><strong>Guiding questions</strong>
+  <ul><li>How much time is needed to explain the task?</li><li>How long will participants need to complete it?</li><li>Is there time for sharing, feedback, and debriefing?</li><li>How many groups or presentations need to be accommodated?</li><li>Have transitions and breaks been included?</li><li>Is the plan realistic for the number of participants?</li></ul>
+ </div>
+ <div class="callout"><strong>Activity timing formula:</strong> Briefing + Execution + Sharing / Demonstration + Debrief = Total activity time.</div>
+ <table>
+  <thead><tr><th>Activity</th><th>Briefing</th><th>Execution</th><th>Sharing</th><th>Debrief</th><th>Total</th></tr></thead>
+  <tbody><tr><td><input placeholder="Activity name"></td><td><input placeholder="5 min"></td><td><input placeholder="15 min"></td><td><input placeholder="10 min"></td><td><input placeholder="5 min"></td><td><input placeholder="35 min"></td></tr>
+  <tr><td><input placeholder="Activity name"></td><td><input placeholder=" min"></td><td><input placeholder=" min"></td><td><input placeholder=" min"></td><td><input placeholder=" min"></td><td><input placeholder=" min"></td></tr></tbody>
+ </table>
+ <h3>B. Resource planning</h3>
+ <table>
+  <thead><tr><th>Resource category</th><th>Examples</th><th>What is required?</th></tr></thead>
+  <tbody>
+   <tr><td>Learning materials</td><td>Slides, handouts, worksheets, case studies</td><td><textarea placeholder="List required materials"></textarea></td></tr>
+   <tr><td>Activity materials</td><td>Flipcharts, markers, sticky notes, cards</td><td><textarea placeholder="List required materials"></textarea></td></tr>
+   <tr><td>Technology</td><td>Laptop, projector, speakers, internet, digital tools</td><td><textarea placeholder="List required technology"></textarea></td></tr>
+   <tr><td>Venue and logistics</td><td>Room layout, tables, chairs, breakout spaces</td><td><textarea placeholder="List venue and setup requirements"></textarea></td></tr>
+   <tr><td>People and support</td><td>Facilitator, co-facilitator, event support</td><td><textarea placeholder="List required people and roles"></textarea></td></tr>
+  </tbody>
+ </table>
+</section>
+
+<section class="final">
+ <span class="tag">Final output</span>
+ <h2>Complete Training Design Blueprint</h2>
+ <p>Before presenting the design, check that the full experience is aligned and deliverable.</p>
+ <div class="questions"><strong>Final quality-check questions</strong>
+  <ul><li>Does the training address a validated performance or development need?</li><li>Is the audience clearly understood?</li><li>Does the design reflect adult learning principles?</li><li>Are the SMART objectives measurable and relevant?</li><li>Does the learning outline cover only the content needed?</li><li>Are the methodologies and activities aligned with the objectives?</li><li>Is the session sequence logical?</li><li>Are timing and resources realistic?</li><li>Is there a way to assess whether learners achieved the objectives?</li></ul>
+ </div>
+ <div class="callout"><strong>Capstone challenge:</strong> Design a training experience for one Student Activity Sector scenario: low student participation, weak student leadership, poor committee coordination, ineffective event promotion, or difficulty managing event challenges. Present the need, audience, SMART objectives, learning outline, methods, activities, session plan, timing, and resources.</div>
+ <div class="actions">
+  <button onclick="window.print()">Print / Save as PDF</button>
+  <button class="secondary" onclick="document.querySelectorAll('input,textarea').forEach(e=>e.value='');document.querySelectorAll('select').forEach(e=>e.selectedIndex=0)">Clear worksheet</button>
+ </div>
+</section>
+<div class="footer">Instructional Design Practical Workbook · Student Activity Sector</div>
+</main>
+</body>
+</html>
